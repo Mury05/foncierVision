@@ -1,0 +1,59 @@
+[
+  {
+    "id": "P001",
+    "numero_parcelle": "001-2024-001",
+    "surface": 1500.0,
+    "coordonnees": {
+      "latitude": 48.8566,
+      "longitude": 2.3522
+    },
+    "proprietaire": {
+      "nom": "Dupont",
+      "prenom": "Jean",
+      "adresse": "123 Rue de la Paix, Paris"
+    },
+    "statut": "libre",
+    "prix_m2": 5000.0,
+    "description": "Terrain constructible en zone urbaine",
+    "date_creation": "2024-01-15T10:00:00",
+    "documents": ["titre_propriete.pdf", "plan_cadastral.pdf"]
+  },
+  {
+    "id": "P002",
+    "numero_parcelle": "001-2024-002", 
+    "surface": 2000.0,
+    "coordonnees": {
+      "latitude": 48.8576,
+      "longitude": 2.3532
+    },
+    "proprietaire": {
+      "nom": "Martin",
+      "prenom": "Marie",
+      "adresse": "456 Avenue des Champs, Paris"
+    },
+    "statut": "occupé",
+    "prix_m2": 4500.0,
+    "description": "Terrain avec construction existante",
+    "date_creation": "2024-01-20T14:30:00",
+    "documents": ["titre_propriete.pdf"]
+  },
+  {
+    "id": "P003",
+    "numero_parcelle": "001-2024-003",
+    "surface": 800.0,
+    "coordonnees": {
+      "latitude": 48.8586,
+      "longitude": 2.3542
+    },
+    "proprietaire": {
+      "nom": "Durand",
+      "prenom": "Pierre",
+      "adresse": "789 Boulevard Saint-Germain, Paris"
+    },
+    "statut": "litige",
+    "prix_m2": 3800.0,
+    "description": "Terrain en cours de régularisation",
+    "date_creation": "2024-02-01T09:15:00",
+    "documents": ["titre_propriete.pdf", "acte_notarie.pdf", "plan_geometre.pdf"]
+  }
+]
